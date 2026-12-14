@@ -1,0 +1,2 @@
+Hello! This is my first secure file transfer project.
+I am learning about TCP, TLS, and SHA-256.
